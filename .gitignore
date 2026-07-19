@@ -1,0 +1,9 @@
+# Local virtual machine and runtime files
+linux-vm/
+
+# Synced ChatGPT project metadata
+AGENTS.md
+sources/
+
+# macOS metadata
+.DS_Store
